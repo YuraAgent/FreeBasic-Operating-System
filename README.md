@@ -1,17 +1,6 @@
-0.3.2_alpha *Remember: shutdown you can see if you not pressing ESC key.
-
-How work a terminal?
-1. Time - show a time
-2. About version - show a current version
-3. Echo - reverse you message
-4. Proccess - show you proccess
-5. Sys - Starting a system FBOs-v0.3.2_Alpha
-
-0.3.2_alpha *Напоминаю! Окно выключении можно увидеть если не нажата конпка ESC
-
-как работает терминал
-1. Time - проказывает время
-2. About version - показывает версию терминала
-3. Echo - показывает копию написанно вами
-4. Proccess - показывает процесс систем
-5. Sys - запускает ОС 
+===============Что изменилось================
+1. Меню - теперь она полностью переработанно единственная функия - это выключение.
+2. Часы - в 1 до 3 версии были тестирования с часами, но потом отказался в пользу меню.
+3. Параметры - в файле sys появились 3 файла EN inf, fb_stp ini, sys conf.
+4. Разработан комманда для отслеживания времени, ЦПУ, и память.
+5. fbterm v0_1 - обнова всех версии терминала целиком.
